@@ -39,8 +39,10 @@ The management of unstructured data is recognized as one of the major unsolved p
 
 * The unstructured data is brought into a 3-tuple of entity-relationship-entity
 * A knowledge graph is built out of the obtained entities and relationship
-* Question is obtained and matched to entity and relationship pair
-* Answer is the result of the 3rd value in the 3-tuple obtained above
+* A question is entered by the user on the UI.
+* The question asked by the user through the UI is sent to the notebook through the Node-Red. Node red helps in integrating the UI with a notebook. 
+* The question gets queried and a suitable response is sent back.
+* The user receives the answer on the UI. 
 
 
 # Included components:
