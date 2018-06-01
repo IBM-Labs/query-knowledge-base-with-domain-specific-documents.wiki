@@ -35,7 +35,7 @@ This composite pattern demonstrates a methodology to derive insights with IBM Cl
 * [Build knowledge base with domain-specific documents](https://github.com/IBM/build-knowledge-base-with-domain-specific-documents)
 
 # Flow:
-The management of unstructured data is recognized as one of the major unsolved problems in the information technology (IT) industry, the main reason is that the tools and techniques that have proved so successful transforming structured data into business intelligence and actionable information simply don’t work when it comes to unstructured data.
+The management of unstructured data is recognized as one of the major unsolved problems in the information technology (IT) industry, the main reason is that the tools and techniques that have proved so successful transforming structured data into business intelligence and actionable information don’t work when it comes to unstructured data.
 
 * The unstructured data is brought into a 3-tuple of entity-relationship-entity
 * A knowledge graph is built out of the obtained entities and relationship
@@ -57,4 +57,16 @@ The management of unstructured data is recognized as one of the major unsolved p
 * [Data Science](https://medium.com/ibm-data-science-experience): Systems and scientific methods to analyze structured and unstructured data in order to extract knowledge and insights.
 
 * [Natural Language Processing](https://researcher.watson.ibm.com/researcher/view_group.php?id=147): Application of computational techniques to the analysis and synthesis of natural language and speech.
+
+# Blog 
+
+Title: Querying the knowledge Base and get the Insights about data.
+
+There are many tutorials and few Code patterns around building the domain-specific knowledge base from set of documents. However, standalone Knowledge graph is of no use if we are not able to extract insights about the domain data.
+
+We have long past that age when search keywords were just strings! Words have much richer meanings attached to them than just being curated set of English alphabets. Take a case where you have quite a few documents regarding the history of a cancer patient and you need a specific answer to these particular questions like When was cancer diagnosed? What were the early symptoms of cancer? This Code Pattern discusses the strategy to query the knowledge graph with the question and find the right answer to it. Hence it is finding the intent of the question, get the right answer. This code pattern uses Waston Studio, Watson NLU, and Node-Red to provide an end to end solution for a user who wants answers to questions related to a document.  
+
+The Entities and Relations are extracted using Watson NLU API along with augmented rules provided by the user This graph will represent the important entities as nodes and the relationship between these nodes as relation edges. It is also known as a knowledge graph. When the user poses a question the questions is first represented in the form of POS tags. Using chunking we extract the nouns as entities and the verbs as relations. Using fuzzy logic techniques the entities and relations obtained from the question are searched for in the knowledge graph table. 
+
+For detailed Algorithm, Check the section `Detailed Algorithm` of the Documentation of the Code Pattern (`Query Knowledge-base with Domain Specific Documents`)[https://github.com/IBM/query-knowledge-base-with-domain-specific-documents#6-detailed-algorithm]. For the entire Code, check the Code Pattern (`Query Knowledge-base with Domain Specific Documents`)[https://github.com/IBM/query-knowledge-base-with-domain-specific-documents]
 
