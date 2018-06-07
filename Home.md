@@ -8,7 +8,7 @@ Querying a knowledge base for documents.
 Use Watson NLU, python NLTK, and IBM DSX to query a Knowledge Base and obtain required answers to questions related to a domain-specific document. 
 
 # Introduction:
-This composite code pattern aims to query a knowledge base and obtain the desired answer to document-specific questions. This code pattern uses Waston Studio, Watson NLU, and Node-Red to provide an end to end solution for a user who wants answers to questions related to a document.
+This pattern is a continuation of an earlier pattern- [Build a Knowledge Base with Domain Specific Documents](https://github.com/IBM/build-knowledge-base-with-domain-specific-documents) it starts with building a knowledge graph from domain-specific documents with a requirement of finding facts. This composite code pattern aims to query a knowledge base and obtain the desired answer to document-specific questions. This code pattern uses Waston Studio, Watson NLU, and Node-Red to provide an end to end solution for a user who wants answers to questions related to a document.
 
 # Author:
 
@@ -29,7 +29,7 @@ This composite code pattern aims to query a knowledge base and obtain the desire
 
 Overview:
 
-This composite pattern uses a knowledge base out of domain-specific documents in order to query and obtain the desired answer to document-specific questions. It uses Waston Studio, Watson NLU and Node-Red to provide an end to end solution for a user who wants answers to questions related to a document.
+This composite pattern uses a knowledge base, built from the [Build a Knowledge Base with Domain Specific Documents](https://github.com/IBM/build-knowledge-base-with-domain-specific-documents) out of domain-specific documents in order to query and obtain the desired answer to document-specific questions. It uses Waston Studio, Watson NLU, and Node-Red to provide an end to end solution for a user who wants answers to questions related to a document.
 This composite pattern demonstrates a methodology to derive insights with IBM Cloud, Watson services, Python NLTK, Orient DB and IBM Data Science experience using the below code pattern:
 
 * [Build knowledge base with domain-specific documents](https://github.com/IBM/build-knowledge-base-with-domain-specific-documents)
@@ -64,7 +64,7 @@ The management of unstructured data is recognized as one of the major unsolved p
 
 Title: Querying the knowledge Base and get the Insights about data.
 
-There are many tutorials and few Code patterns around building the domain-specific knowledge base from set of documents. However, standalone Knowledge graph is of no use if we are not able to extract insights about the domain data.
+There are many tutorials and few Code patterns around building the domain-specific knowledge base from a set of documents. However, standalone Knowledge graph is of no use if we are not able to extract insights about the domain data.
 
 We have long past that age when search keywords were just strings! Words have much richer meanings attached to them than just being curated set of English alphabets. Take a case where you have quite a few documents regarding the history of a cancer patient and you need a specific answer to these particular questions like When was cancer diagnosed? What were the early symptoms of cancer? This Code Pattern discusses the strategy to query the knowledge graph with the question and find the right answer to it. Hence it is finding the intent of the question, get the right answer. This code pattern uses Waston Studio, Watson NLU, and Node-Red to provide an end to end solution for a user who wants answers to questions related to a document.  
 
