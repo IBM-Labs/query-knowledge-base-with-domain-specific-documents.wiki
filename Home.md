@@ -27,10 +27,10 @@ This pattern is a continuation of an earlier pattern- [Build a Knowledge Base wi
 * 
 
 
-Overview:
+# Overview:
 
 This composite pattern uses a knowledge base, built from the [Build a Knowledge Base with Domain Specific Documents](https://github.com/IBM/build-knowledge-base-with-domain-specific-documents) out of domain-specific documents in order to query and obtain the desired answer to document-specific questions. It uses Waston Studio, Watson NLU, and Node-Red to provide an end to end solution for a user who wants answers to questions related to a document.
-This composite pattern demonstrates a methodology to derive insights with IBM Cloud, Watson services, Python NLTK, Orient DB and IBM Data Science experience using the below code pattern:
+This composite pattern demonstrates a methodology to derive insights from the knowledge graph with IBM Cloud, Watson services, Python NLTK, Python package Mammoth and IBM Data Science experience using the below code pattern:
 
 * [Build knowledge base with domain-specific documents](https://github.com/IBM/build-knowledge-base-with-domain-specific-documents)
 
