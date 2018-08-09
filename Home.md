@@ -12,7 +12,7 @@ This pattern is a continuation of an earlier pattern- [Build a Knowledge Base wi
 
 # Author:
 
-* [Neha Setia](https://www.linkedin.com/in/nehasetia/), [Shikha Maheshwari](https://www.linkedin.com/in/shikha-maheshwari-b2352921/)
+* [Neha Setia](https://www.linkedin.com/in/nehasetia/), 
 
 
 # Code:
@@ -24,7 +24,7 @@ This pattern is a continuation of an earlier pattern- [Build a Knowledge Base wi
 
 # Video:
 
-* 
+* https://www.youtube.com/watch?v=qMUDB7k8x3I&feature=youtu.be
 
 
 # Overview:
