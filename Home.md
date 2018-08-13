@@ -12,7 +12,7 @@ This pattern is a continuation of an earlier pattern- [Build a Knowledge Base wi
 
 # Author:
 
-* [Neha Setia](https://www.linkedin.com/in/nehasetia/), 
+* [Neha Setia](https://www.linkedin.com/in/nehasetia/), [Shikha Maheshwari](https://www.linkedin.com/in/shikha-maheshwari-b2352921/), [Vishal Chahal](https://developer.ibm.com/code/advocates/vishal-chahal), [Manjula Hosurmath](https://developer.ibm.com/code/advocates/manjula-hosurmath).
 
 
 # Code:
